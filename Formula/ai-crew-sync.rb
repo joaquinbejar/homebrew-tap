@@ -3,28 +3,28 @@
 class AiCrewSync < Formula
   desc "MCP coordination bus for a team's AI coding agents"
   homepage "https://github.com/joaquinbejar/ai-crew-sync"
-  version "0.7.10"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.7.10/ai-crew-sync-v0.7.10-aarch64-apple-darwin.tar.gz"
-      sha256 "ee5c90868b442f64edc94173ea87572030612d835c9facd5d2a4797677b7d652"
+      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.8.0/ai-crew-sync-v0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "54a88daa37b8d3596d8724a6b899aee07fa8da6b4449cc1019ce71a50042b941"
     end
     on_intel do
-      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.7.10/ai-crew-sync-v0.7.10-x86_64-apple-darwin.tar.gz"
-      sha256 "59620d2013124db4e84ddb5bc9f51f172f004440bb74c4758c29a69dd0bbef70"
+      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.8.0/ai-crew-sync-v0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "bab2dd20a68ae01f0f38a818248fa92ac04c3695b52e5706b44992782714593b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.7.10/ai-crew-sync-v0.7.10-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "be1b83edc88547d3b783ed7038e3f29538f7e63199d60f2183d84a4594a69577"
+      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.8.0/ai-crew-sync-v0.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "51ea316796f6d5fbda543bd842b8999e622657c20cbfad80680e619bec7fc767"
     end
     on_intel do
-      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.7.10/ai-crew-sync-v0.7.10-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ff6ad718679c3a54ae9d9f27773ec7a65ecf29ccbac77ce4728369634b6c495e"
+      url "https://github.com/joaquinbejar/ai-crew-sync/releases/download/v0.8.0/ai-crew-sync-v0.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2711287e719bfa81feda35580430e084f3dd111177df67ad71fe8e39f4e0ebfa"
     end
   end
 
