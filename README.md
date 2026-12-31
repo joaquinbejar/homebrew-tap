@@ -16,6 +16,16 @@ docker pull ghcr.io/joaquinbejar/ai-crew-sync
 
 The formula is updated automatically when a release is published.
 
+## iSCSIKit
+
+[iSCSIKit](https://github.com/joaquinbejar/iSCSIKit) connects iSCSI LUNs as disks on Apple Silicon Macs:
+
+```bash
+brew install --cask joaquinbejar/tap/iscsikit
+```
+
+Then open the app and install its driver. This cask is updated by hand with each release.
+
 ## Contribution and Contact
 
 ### **Contact Information**
